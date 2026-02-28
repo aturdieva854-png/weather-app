@@ -1,0 +1,35 @@
+/* ========== ICON STYLES ========== */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.icon-small {
+  font-size: 1.2em;
+}
+
+.icon-medium {
+  font-size: 1.8em;
+}
+
+.icon-large {
+  font-size: 2.5em;
+}
+
+.icon-xlarge {
+  font-size: 3.5em;
+}
+
+/* Icon Padding Variants */
+.icon-padded {
+  padding: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+}
+
+.icon-padded:hover {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
+  transform: scale(1.1);
+}
